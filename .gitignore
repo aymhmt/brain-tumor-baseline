@@ -1,11 +1,39 @@
+# macOS
 .DS_Store
+
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local settings
 .venv/
 venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Local MRI data and generated model artifacts
 archive/
 data/
+input/
+inputs/
 outputs/
 checkpoints/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+*.nii
+*.nii.gz
 *.pt
 *.pth
+*.ckpt

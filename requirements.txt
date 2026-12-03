@@ -1,8 +1,5 @@
-numpy
-opencv-python
-matplotlib
-torch
-torchvision
-scikit-learn
-seaborn
-tqdm
+nnunetv2>=2.6,<3.0
+nibabel>=5.0,<6.0
+numpy>=1.24,<3.0
+opencv-python>=4.7
+torch>=2.0
